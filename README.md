@@ -10,7 +10,7 @@
 ---
 
 ### 👨‍💻 About Me  
-- 🎓 I’m pursuing a **Bachelor’s Degree in Computer Science** at Addis Ababa University.  
+- 🎓 I’m a **Computer Science Graduate** From Addis Ababa University.  
 - 🌱 Currently exploring **GraphQL and Golang** to build scalable apps.  
 - 💡 Experienced in **React.js,Next.js,Firebase, Node.js, Django,PostgreSQL,Prisma ORM and Tailwind CSS**.  
 - 👯 I love collaborating on **real-world projects**, from SaaS platforms to AI-powered solutions.  
